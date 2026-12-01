@@ -4732,3 +4732,5 @@ section,
   border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
 }
+/* accessibility: dark text on the teal submit button (contrast 2.3 -> 7+) */
+.contact .php-email-form button[type=submit] { color: #062624; }
